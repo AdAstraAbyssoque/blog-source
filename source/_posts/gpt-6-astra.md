@@ -4,6 +4,7 @@ date: 2026-09-04 04:40:00
 categories: 人工智能
 tags:
   - 小红书技术笔记
+top_group_index: 58
 cover: https://adastraabyssoque.github.io/blog-raincedar/img/xhs/gpt-6-astra/01.webp
 ---
 

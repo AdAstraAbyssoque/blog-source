@@ -12,6 +12,16 @@ hexo.extend.filter.register('after_render:html', function (data) {
       }
       return whole;
     });
+
+  // The theme emits some recommendation links directly from the post path.
+  data = data.replace(/(<a\b[^>]*?\bhref\s*=\s*)(["'])(\/?\d{4}\/\d{2}\/\d{2}\/[^"'<>]+)\2/gi,
+    (_, before, quote, target) => before + quote + root + target.replace(/^\//, '') + quote);
+
+  // Keep the original recommendation tiles, but show them without a click.
+  // The theme already uses the same tiles directly on narrow screens.
+  if (data.includes('class="topGroup"') && data.includes('id="todayCard"')) {
+    data = data.replace('</head>', '<style id="raincedar-visible-home-cards">.topGroup > .recent-post-item{display:flex}.topGroup > #todayCard{display:none}</style></head>');
+  }
   return data.replace(/<img\b[^>]*>/gi, (tag) => {
     const m = tag.match(/\sdata-lazy-src\s*=\s*(["'])([^"']+)\1/i);
     if (!m) return tag;

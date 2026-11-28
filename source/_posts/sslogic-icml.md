@@ -4,6 +4,7 @@ date: 2026-05-01 03:09:00
 categories: 人工智能
 tags:
   - 小红书技术笔记
+top_group_index: 56
 cover: https://adastraabyssoque.github.io/blog-raincedar/img/xhs/sslogic-icml/02.webp
 ---
 

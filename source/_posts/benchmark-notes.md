@@ -4,6 +4,7 @@ date: 2026-06-10 01:45:00
 categories: 人工智能
 tags:
   - 小红书技术笔记
+top_group_index: 57
 cover: https://adastraabyssoque.github.io/blog-raincedar/img/xhs/benchmark-notes/01.webp
 ---
 

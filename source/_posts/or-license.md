@@ -4,6 +4,7 @@ date: 2026-10-20 23:43:00
 categories: 人工智能
 tags:
   - 小红书技术笔记
+top_group_index: 59
 cover: https://adastraabyssoque.github.io/blog-raincedar/img/xhs/or-license/01.webp
 ---
 

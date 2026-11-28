@@ -6,6 +6,7 @@ categories: 人工智能
 tags:
   - Coding Agent
   - HPC
+top_group_index: 60
 cover: https://adastraabyssoque.github.io/blog-raincedar/img/accelerate-bench-cover.svg
 description: '为大家介绍自己和朋友们在Hy新完成的Application级别的计算程序优化Benchmark: AccelerateBench'
 ---
