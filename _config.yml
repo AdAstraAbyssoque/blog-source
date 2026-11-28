@@ -3,18 +3,18 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: 落雨杉
+title: 落羽杉
 subtitle: "是乍见之欢，也是天各一方"
 description: ""
 keywords:
-author: 落雨杉
+author: 落羽杉
 language: zh-CN
 timezone: "Asia/Hong_Kong"
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: http://raincedar.me/
-root: /
+url: https://adastraabyssoque.github.io/blog-raincedar
+root: /blog-raincedar/
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
@@ -102,10 +102,8 @@ theme: anzhiyu
 
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
-deploy:
-  type: git
-  repo: https://github.com/AdAstraAbyssoque/AdAstraAbyssoque.github.io
-  branch: main
+# Build locally; never use the legacy deploy target (the academic website).
+deploy: {}
 
 aplayer:
   meting: true

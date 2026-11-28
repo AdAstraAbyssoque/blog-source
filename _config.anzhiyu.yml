@@ -1,0 +1,27 @@
+avatar:
+  img: https://ooo.0x0.ooo/2024/10/03/O4ldiD.jpg
+social:
+  Github: https://github.com/AdAstraAbyssoque || anzhiyu-icon-github
+home_top:
+  siteText: adastraabyssoque.github.io
+  category:
+    - name: 人工智能
+      path: /categories/人工智能/
+      shadow: var(--anzhiyu-shadow-blue)
+      class: blue
+      icon: anzhiyu-icon-dove
+    - name: 大学
+      path: /categories/大学/
+      shadow: var(--anzhiyu-shadow-red)
+      class: red
+      icon: anzhiyu-icon-fire
+    - name: 生活
+      path: /categories/生活日常/
+      shadow: var(--anzhiyu-shadow-green)
+      class: green
+      icon: anzhiyu-icon-book
+  banner:
+    tips: 复刊首篇 · Accelerate Bench
+    title: 作为一作分享 AccelerateBench！
+    image: https://adastraabyssoque.github.io/blog-raincedar/img/accelerate-bench-cover.svg
+    link: https://adastraabyssoque.github.io/blog-raincedar/2026/11/29/accelerate-bench/
