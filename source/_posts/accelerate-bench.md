@@ -1,6 +1,7 @@
 ---
 title: 作为一作分享 AccelerateBench！
-date: 2026-11-29 04:00:00
+date: 2026-11-17 23:40:00
+permalink: 2026/11/29/accelerate-bench/
 categories: 人工智能
 tags:
   - Coding Agent
@@ -33,4 +34,22 @@ description: '为大家介绍自己和朋友们在Hy新完成的Application级�
 
 ---
 
-[小红书原帖（配图见原帖）](https://www.xiaohongshu.com/explore/6afc7587000000002b002d48) · [项目](https://acceleratebench.com/) · [论文](https://arxiv.org/abs/2611.20882)
+[小红书原帖](https://www.xiaohongshu.com/explore/6afc7587000000002b002d48) · [项目](https://acceleratebench.com/) · [论文](https://arxiv.org/abs/2611.20882)
+
+## 原帖配图
+
+![原帖 P1](https://adastraabyssoque.github.io/blog-raincedar/img/xhs/accelerate-bench/01.webp)
+
+![原帖 P2](https://adastraabyssoque.github.io/blog-raincedar/img/xhs/accelerate-bench/02.webp)
+
+![原帖 P3](https://adastraabyssoque.github.io/blog-raincedar/img/xhs/accelerate-bench/03.webp)
+
+![原帖 P4](https://adastraabyssoque.github.io/blog-raincedar/img/xhs/accelerate-bench/04.webp)
+
+![原帖 P5](https://adastraabyssoque.github.io/blog-raincedar/img/xhs/accelerate-bench/05.webp)
+
+![原帖 P6](https://adastraabyssoque.github.io/blog-raincedar/img/xhs/accelerate-bench/06.webp)
+
+![原帖 P7](https://adastraabyssoque.github.io/blog-raincedar/img/xhs/accelerate-bench/07.webp)
+
+![原帖 P8](https://adastraabyssoque.github.io/blog-raincedar/img/xhs/accelerate-bench/08.webp)
