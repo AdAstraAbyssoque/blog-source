@@ -25,3 +25,10 @@ home_top:
     title: 作为一作分享 AccelerateBench！
     image: https://adastraabyssoque.github.io/blog-raincedar/img/xhs/accelerate-bench/03.webp
     link: https://adastraabyssoque.github.io/blog-raincedar/2026/11/29/accelerate-bench/
+
+# The upstream demo QR codes are not the author's.
+reward:
+  enable: false
+  QR_code: []
+ptool:
+  share_mobile: false

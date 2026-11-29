@@ -583,3 +583,19 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   #recent-posts>.recent-post-item{width:calc(50% - 7px);margin:0}
   #recent-posts>:is(#categoryBar,#pagination){width:100%;flex:0 0 100%}
 }
+
+/* On phones the header is only the wordmark; the masthead links to the archive. */
+@media(max-width:768px){#rc-safe-nav > a:not(:first-child){display:none!important}}
+
+/* Never show the theme's demo donation account or its QR tools. */
+.post-reward,.rewardLeftButton,.console-card-group-reward,
+#post-tools .share-link.mobile,#quit-box{display:none!important}
+
+/* Night mode changes the page, not the photograph or the data in a figure. */
+html[data-theme="dark"]{color-scheme:dark}
+html[data-theme="dark"] :is(#article-container,#recent-posts,#home_top .topGroup) img{
+  filter:none!important;mix-blend-mode:normal!important;opacity:1!important;
+}
+html[data-theme="dark"] #article-container :is(.rc-figure-original,.rc-figure .fancybox){
+  background:var(--rc-surface);padding:0;
+}
