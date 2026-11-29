@@ -504,3 +504,52 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 #recent-posts .post_cover img[src*="/img/xhs/"]{
   object-fit:contain!important;object-position:center!important;background:#faf9f5;
 }
+
+/* Remove the empty legacy promotional tile and any one-pixel cover placeholders. */
+#aside-content #card-wechat{display:none!important}
+:is(#recent-posts,#home_top .topGroup) .post_cover:not(:has(img[src]:not([src^="data:"]))){display:none!important}
+
+@media(max-width:768px){
+  :root{--rc-page-gutter:clamp(14px,4.5vw,20px);--rc-page-gap:14px}
+  body:has(.rc-home-banner) #rc-safe-nav{
+    padding-inline:var(--rc-page-gutter);padding-block:10px;
+  }
+  body:has(.rc-home-banner) #page-header.not-top-img{height:8px!important}
+  #home_top{
+    box-sizing:border-box;width:100%;margin:0 auto!important;
+    padding:0 var(--rc-page-gutter)!important;
+  }
+  #home_top #bannerGroup{margin:0!important}
+  #home_top #random-banner.rc-home-banner{
+    margin:0;height:clamp(198px,57vw,244px);min-height:0;
+  }
+  .rc-landing-copy{padding:22px 17px 0}
+  .rc-landing h1{font-size:clamp(43px,12vw,57px)}
+  .rc-landing .rc-landing-kicker{margin-bottom:.43rem}
+  .rc-landing .rc-landing-subtitle{margin-top:.38rem}
+  .rc-landing .rc-landing-nav{margin-top:6px}
+  /* On phones, the masthead is the one special first-screen element.
+     The straight reading list is easier to scan than duplicated carousels. */
+  #home_top .categoryGroup,#home_top .topGroup{display:none!important}
+
+  #content-inner.layout:has(#recent-posts){
+    box-sizing:border-box;width:100%;margin:var(--rc-page-gap) auto 0!important;
+    padding:0 var(--rc-page-gutter) 20px!important;
+  }
+  #content-inner.layout #recent-posts,#content-inner.layout #aside-content{
+    flex-basis:auto;width:100%;min-width:0;margin-inline:0!important;padding-inline:0!important;
+  }
+  #recent-posts #categoryBar{width:100%;padding-inline:0!important;margin:0!important}
+  #recent-posts #category-bar{margin:0 0 12px!important}
+  #content-inner.layout #recent-posts>.recent-post-item{
+    box-sizing:border-box;width:100%!important;margin:0 0 var(--rc-page-gap)!important;
+  }
+  #recent-posts #pagination{margin:0 0 var(--rc-page-gap)!important}
+  #content-inner.layout #aside-content>.card-widget{
+    box-sizing:border-box;width:100%;margin-inline:0!important;
+  }
+}
+
+:is(#recent-posts,#home_top .topGroup) .post_cover img[src*="/img/covers/restored/"]{
+  object-fit:contain!important;object-position:center!important;background:#efede7;
+}
