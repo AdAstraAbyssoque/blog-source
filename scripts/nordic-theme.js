@@ -9,7 +9,9 @@ const version = (base, file) => createHash('sha256')
 // import chain even when Pages is already serving new HTML.
 hexo.extend.filter.register('after_render:html', function (data) {
   const v = version(hexo.base_dir, 'css/raincedar-nordic.css');
-  return data.replace(/(href=["'][^"']*?css\/index\.css)(["'])/i, '$1?v=' + v + '$2');
+  const root = hexo.config.root || "/";
+  const preload = `<link rel="preload" href="${root}fonts/raincedar-song-core-dd7038638b.woff2" as="font" type="font/woff2" crossorigin>`;
+  return data.replace(/(href=["'][^"']*?css\/index\.css)(["'])/i, '$1?v=' + v + '$2').replace('</head>', preload + '</head>');
 }, 980);
 
 

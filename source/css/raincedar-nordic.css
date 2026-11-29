@@ -287,15 +287,25 @@ body {font-family:var(--rc-sans);color:var(--rc-ink);background:var(--rc-paper)}
 #rightside #mobile-toc-button:before{content:"≡"}
 #rightside #go-up:before{content:"↑"}
 
-/* Type system: print-like headings and native screen text. No font downloads. */
+/* Self-hosted Song type for Chinese headings. Body text remains native. */
+@font-face{
+  font-family:"RainCedar Song";font-weight:400;font-style:normal;font-display:swap;
+  src:url("../fonts/raincedar-song-core-dd7038638b.woff2") format("woff2");
+  unicode-range:U+3001,U+300A,U+300B,U+300C,U+300D,U+4E2A,U+4E5F,U+4E8E,U+4EBA,U+4F5C,U+5171,U+5173,U+5199,U+5206,U+535A,U+539F,U+5408,U+56FE,U+591A,U+5927,U+5B66,U+5BA2,U+5DE5,U+5E38,U+5E74,U+5F52,U+5F55,U+624B,U+6280,U+641C,U+6587,U+65E5,U+667A,U+66F4,U+6708,U+672F,U+6749,U+679C,U+6807,U+6863,U+6D3B,U+751F,U+76EE,U+7AE0,U+7B7E,U+7BC7,U+7C7B,U+7D22,U+7ED3,U+7FBD,U+80FD,U+843D,U+8BB0,U+8BBA,U+8BC4,U+8BFB,U+8FD1,U+96C6,U+FF08,U+FF09,U+FF1A;
+}
+@font-face{
+  font-family:"RainCedar Song";font-weight:400;font-style:normal;font-display:swap;
+  src:url("../fonts/raincedar-song-headings-638d50d85a.woff2") format("woff2");
+  unicode-range:U+4E00,U+4E09,U+4E0A,U+4E0B,U+4E0D,U+4E0E,U+4E1A,U+4E3A,U+4E3B,U+4E48,U+4E50,U+4E9B,U+4EAB,U+4EC0,U+4ECB,U+4ECE,U+4ED6,U+4EE3,U+4EFB,U+4F18,U+4F20,U+4F46,U+4F55,U+4F8B,U+4FE1,U+5077,U+514D,U+5168,U+5176,U+5177,U+5185,U+51B3,U+51FA,U+522B,U+5230,U+5236,U+524D,U+529B,U+52A0,U+52A1,U+52B1,U+52BF,U+5305,U+5316,U+5377,U+53BB,U+53CD,U+53D1,U+540E,U+5411,U+544A,U+5546,U+56DE,U+56E0,U+56F0,U+5728,U+578B,U+5883,U+589E,U+590D,U+592A,U+5934,U+5956,U+597D,U+5982,U+5999,U+5B9E,U+5BDF,U+5C0F,U+5C1D,U+5C55,U+5DE7,U+5E7B,U+5E94,U+5EA6,U+5EFA,U+5F15,U+5F3A,U+5F71,U+5FC3,U+600E,U+601D,U+603B,U+60F3,U+610F,U+611F,U+620F,U+6210,U+6211,U+6218,U+6295,U+6298,U+62A5,U+6311,U+6349,U+6355,U+636E,U+63A7,U+63A8,U+63CF,U+64AD,U+6570,U+65B0,U+65B9,U+65F6,U+661F,U+662F,U+6709,U+671B,U+671F,U+672A,U+672B,U+672C,U+673A,U+6765,U+677F,U+6781,U+6790,U+6838,U+6848,U+68A6,U+68C0,U+6982,U+6A21,U+6B4C,U+6B63,U+6B65,U+6BB5,U+6C49,U+6CA1,U+6CD5,U+6D41,U+6D4B,U+6D77,U+6E38,U+6E90,U+6EE1,U+707F,U+70B9,U+70C2,U+7247,U+7248,U+7279,U+72B6,U+731C,U+7387,U+73A9,U+73B0,U+7406,U+7528,U+7559,U+7684,U+770B,U+771F,U+7801,U+7814,U+793A,U+7A0B,U+7A76,U+7AA5,U+7AEF,U+7B49,U+7B79,U+7B80,U+7C97,U+7CD9,U+7EA7,U+7ECD,U+7EDF,U+7EF4,U+7EFC,U+800C,U+81EA,U+81F4,U+82E5,U+865A,U+8840,U+884C,U+8981,U+89C2,U+89C4,U+89E3,U+8A00,U+8BA1,U+8BBE,U+8BC6,U+8BD5,U+8BDA,U+8BED,U+8BF4,U+8C03,U+8C37,U+8C46,U+8D28,U+8D44,U+8D77,U+8D8B,U+8DEF,U+8F91,U+8FB9,U+8FC7,U+8FD0,U+8FD8,U+8FF0,U+9006,U+9009,U+903B,U+907F,U+91CC,U+91CF,U+957F,U+95EE,U+95F4,U+9610,U+96BE,U+9762,U+9769,U+97F3,U+9891,U+9898,U+98CE,U+9986,U+9AA4,U+FF01,U+FF0C,U+FF1F,U+FF5C;
+}
 :root{
   --rc-reading: -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",system-ui,sans-serif;
-  --rc-editorial: "Songti SC","Noto Serif CJK SC","STSong",Georgia,serif;
+  --rc-editorial: "RainCedar Song",Georgia,"Songti SC","Noto Serif CJK SC","STSong",serif;
 }
 body,#article-container{font-family:var(--rc-reading)}
-#nav #site-name .title{font-family:var(--rc-editorial);font-weight:650;letter-spacing:.08em}
+#nav #site-name .title{font-family:var(--rc-editorial);font-weight:400;letter-spacing:.08em}
 #page-header.post-bg #post-info .post-title{
-  font:650 clamp(32px,3.35vw,49px)/1.27 var(--rc-editorial);
+  font:400 clamp(32px,3.35vw,49px)/1.27 var(--rc-editorial);
   letter-spacing:-.026em;overflow-wrap:break-word;word-break:normal;text-wrap:balance;
 }
 #post-info #post-meta{font:400 .82rem/1.65 var(--rc-reading);font-variant-numeric:tabular-nums}
@@ -309,7 +319,7 @@ body,#article-container{font-family:var(--rc-reading)}
   color:var(--rc-ink);font-weight:500;font-size:1.06em;line-height:1.78;padding-bottom:1.2em;
 }
 #article-container :is(h1,h2,h3){
-  font-family:var(--rc-editorial);font-weight:650;letter-spacing:-.018em;text-wrap:pretty;
+  font-family:var(--rc-editorial);font-weight:400;letter-spacing:-.018em;text-wrap:pretty;
 }
 #article-container h2{font-size:1.4em;margin-top:2.15em;margin-bottom:.68em}
 #article-container h3{font-size:1.13em}
@@ -345,7 +355,7 @@ body,#article-container{font-family:var(--rc-reading)}
   font:500 11px/1.4 var(--rc-reading);letter-spacing:.2em;margin:0 0 .7rem .12rem;
 }
 .rc-landing h1{
-  font:650 clamp(49px,4.8vw,74px)/1.12 var(--rc-editorial);
+  font:400 clamp(49px,4.8vw,74px)/1.12 var(--rc-editorial);
   letter-spacing:.035em;white-space:nowrap;
 }
 .rc-landing .rc-landing-subtitle{font:400 14px/1.5 var(--rc-reading);margin:.48rem 0 0 .14rem}
