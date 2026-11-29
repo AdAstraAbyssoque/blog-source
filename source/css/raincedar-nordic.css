@@ -209,3 +209,80 @@ body {font-family:var(--rc-sans);color:var(--rc-ink);background:var(--rc-paper)}
 #aside-content .card-info .author-info__name {color:var(--rc-ink)!important}
 #aside-content .card-info .author-info__desc{color:var(--rc-muted)!important}
 #aside-content .card-info .author-info__bottom-group-left {color:var(--rc-ink)}
+
+/* Reading edition. Native HTML figures and disclosures work with JS off. */
+#home_top #random-banner:before{content:"技术手记";font-family:var(--rc-sans);font-weight:600;letter-spacing:.15em}
+#home_top #random-hover:after{content:"写技术，也写日常"}
+#home_top .recent-post-top-text{display:none}
+#home_top .topGroup .post_cover a,#recent-posts .post_cover a{background:#eff0ea}
+#home_top .topGroup img[src*="/xhs/accelerate-bench/03.webp"],
+#recent-posts img[src*="/xhs/accelerate-bench/03.webp"]{object-fit:contain!important;background:#fff}
+#recent-posts>.recent-post-item:has(.post_cover){height:auto;min-height:0}
+#recent-posts>.recent-post-item:has(.post_cover) .post_cover{height:clamp(150px,17vw,228px)}
+#recent-posts>.recent-post-item:has(.post_cover) .recent-post-info{height:auto;min-height:127px;padding:18px 23px 20px}
+#recent-posts .unvisited-post,#recent-posts .newPost{display:none}
+#recent-posts .recent-post-info .article-title{margin-top:4px}
+#page-header.post-bg:has(img[src*="/xhs/accelerate-bench/03.webp"]) #post-top-cover{
+  position:absolute;width:min(44vw,550px);inset:0 4vw 0 auto;margin:0;transform:none;opacity:.72;
+}
+#page-header.post-bg:has(img[src*="/xhs/accelerate-bench/03.webp"]) #post-top-bg{object-fit:contain;min-width:0;padding:42px 0}
+#page-header.post-bg:has(img[src*="/xhs/accelerate-bench/03.webp"]) #post-top-cover:after{background:linear-gradient(90deg,#26382c 0%,transparent 26%);box-shadow:none}
+#page-header.post-bg:has(img[src*="/xhs/accelerate-bench/03.webp"]) .post-title{max-width:62%;text-shadow:0 1px 2px #25332a}
+#article-container:has(.rc-figure){max-width:790px;margin-inline:auto}
+#article-container .rc-lead{
+  padding-bottom:1.15em;border-bottom:1px solid var(--rc-line);
+  font-size:clamp(18px,1.55vw,21px);line-height:1.68;font-weight:650;color:var(--rc-moss);
+}
+#article-container .rc-original-tags,#article-container .rc-original-note{
+  color:var(--rc-muted);font-size:.87em;line-height:1.70;overflow-wrap:anywhere
+}
+#article-container .rc-figure{
+  max-width:780px;margin:2rem auto 2.7rem;overflow:hidden;background:var(--rc-surface);
+  border:1px solid var(--rc-line);border-radius:10px;
+}
+#article-container .rc-figure-series .rc-figure{margin-block:1.15rem}
+#article-container .rc-figure-series{margin-block:2rem 2.6rem}
+#article-container .rc-figure-original,#article-container .rc-figure .fancybox{
+  display:block;background:#fff;padding:clamp(8px,1.45vw,18px);border-radius:0;text-decoration:none;
+}
+#article-container .rc-figure img{
+  display:block;width:auto;height:auto;max-width:100%;max-height:620px;margin:0 auto;border-radius:0;
+  object-fit:contain;box-shadow:none;
+}
+#article-container .rc-figure figcaption{
+  display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.85em;align-items:baseline;
+  color:var(--rc-muted);font-size:13px;line-height:1.62;border-top:1px solid var(--rc-line);padding:10px 14px;
+}
+#article-container .rc-figure-no{font-family:var(--rc-mono);color:var(--rc-moss);font-size:.88em}
+#article-container .rc-figure figcaption a{white-space:nowrap;text-decoration:none}
+#article-container .rc-supplement{
+  margin:2rem 0;border-block:1px solid var(--rc-line);background:var(--rc-surface);padding:0 12px;
+}
+#article-container .rc-supplement summary{
+  cursor:pointer;padding:.7rem .15rem;font-weight:650;color:var(--rc-moss);font-size:.9em
+}
+#article-container .rc-supplement summary span{font-weight:400;color:var(--rc-muted);margin-inline-start:.6em}
+@media(max-width:768px){
+  #recent-posts>.recent-post-item:has(.post_cover) .post_cover{height:175px}
+  #recent-posts>.recent-post-item:has(.post_cover) .recent-post-info{min-height:112px;padding:14px 16px 16px}
+  #page-header.post-bg:has(img[src*="/xhs/accelerate-bench/03.webp"]) #post-top-cover{display:none}
+  #page-header.post-bg:has(img[src*="/xhs/accelerate-bench/03.webp"]) .post-title{max-width:100%;text-shadow:none}
+  #article-container .rc-figure{margin-block:1.25rem 1.8rem}
+  #article-container .rc-figure figcaption{gap:.55em;padding:8px 10px;font-size:12px}
+}
+/* Let title and metadata occupy separate rows when the feed cards shrink. */
+#recent-posts>.recent-post-item:has(.post_cover) .recent-post-info{display:flex;flex-direction:column;align-items:stretch;justify-content:space-between}
+#recent-posts>.recent-post-item:has(.post_cover) .recent-post-info-top,
+#recent-posts>.recent-post-item:has(.post_cover) .article-meta-wrap{position:static;inset:auto;padding:0;width:100%}
+#recent-posts>.recent-post-item .recent-post-info-top-tips{margin-top:0}
+#recent-posts>.recent-post-item .recent-post-info .article-meta-wrap{margin-top:10px}
+#recent-posts>.recent-post-item .recent-post-info :is(.unvisited-post,.newPost){display:none}
+#rightside>div>button{
+  color:var(--rc-moss);background:var(--rc-surface);border:1px solid var(--rc-line);box-shadow:none
+}
+#rightside>div>button:hover{background:var(--rc-wash)}
+#rightside #rightside-config>i,#rightside #mobile-toc-button>i,#rightside #go-up>i{display:none}
+#rightside :is(#rightside-config,#mobile-toc-button,#go-up):before{display:inline;font:600 17px/1 var(--rc-sans)}
+#rightside #rightside-config:before{content:"⋯"}
+#rightside #mobile-toc-button:before{content:"≡"}
+#rightside #go-up:before{content:"↑"}
