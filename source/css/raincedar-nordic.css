@@ -553,3 +553,33 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 :is(#recent-posts,#home_top .topGroup) .post_cover img[src*="/img/covers/restored/"]{
   object-fit:contain!important;object-position:center!important;background:#efede7;
 }
+
+/* A cover's own aspect ratio sets its height. There is no mat or crop. */
+#recent-posts>.recent-post-item:has(.post_cover img[src]:not([src^="data:"])){
+  flex-direction:column;align-items:stretch;
+}
+:is(#recent-posts,#home_top .topGroup)>.recent-post-item .post_cover:has(img[src]:not([src^="data:"])),
+:is(#recent-posts,#home_top .topGroup)>.recent-post-item .post_cover a:has(img[src]:not([src^="data:"])){
+  display:block!important;box-sizing:border-box;width:100%!important;height:auto!important;
+  min-height:0!important;max-height:none!important;flex:0 0 auto;order:0;
+  background:transparent!important;padding:0!important;margin:0!important;line-height:0;
+}
+:is(#recent-posts,#home_top .topGroup)>.recent-post-item .post_cover img[src]:not([src^="data:"]){
+  display:block!important;width:100%!important;height:auto!important;aspect-ratio:auto!important;
+  max-height:none!important;max-width:100%;margin:0!important;padding:0!important;
+  object-fit:contain!important;background:transparent!important;border-radius:0!important;
+  transform:none!important;filter:none!important;opacity:1!important;
+}
+@media(min-width:769px){
+  #home_top .swiper_container_card{height:auto;align-items:flex-start}
+  #home_top .topGroup{height:auto;min-height:0;align-items:flex-start;align-content:start;row-gap:8px}
+  #home_top .topGroup>.recent-post-item{
+    height:auto!important;max-height:none!important;min-height:0;margin-block:0!important;
+  }
+  #recent-posts{align-items:flex-start}
+}
+@media(min-width:769px) and (max-width:1200px){
+  #recent-posts{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 0}
+  #recent-posts>.recent-post-item{width:calc(50% - 7px);margin:0}
+  #recent-posts>:is(#categoryBar,#pagination){width:100%;flex:0 0 100%}
+}
