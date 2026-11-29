@@ -32,3 +32,7 @@ reward:
   QR_code: []
 ptool:
   share_mobile: false
+
+# Public contact city, not a detected IP location.
+post_copyright:
+  location: 广州

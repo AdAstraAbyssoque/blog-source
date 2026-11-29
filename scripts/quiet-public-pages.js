@@ -10,6 +10,8 @@ function quietPublicPages(data) {
   const root = '/blog-raincedar/';
   if (origin !== 'https://adastraabyssoque.github.io' || !pathname.startsWith(root)) return data;
   const route = pathname.slice(root.length);
+  // The theme's badge is a configured city, not an IP lookup.
+  data = (function(data){return data.replace(/(<span class="post-meta-position") title="作者IP属地为(?:长沙|广州)"(><i class="anzhiyufont anzhiyu-icon-location-dot"><\/i>)(?:长沙|广州)(<\/span>)/g,'$1 title="所在地"$2广州$3');})(data);
   if (!/^(?:$|archives(?:\/|$)|categories\/人工智能(?:\/|$)|tags\/小红书技术笔记(?:\/|$)|page\/)/.test(decodeURI(route)) &&
       !data.includes('data-xhs-body="true"')) return data;
   const local = (value) => /^(?:\/blog-raincedar\/|data:|#)/i.test(value) ||
