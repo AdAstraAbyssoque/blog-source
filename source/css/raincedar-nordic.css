@@ -494,3 +494,13 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   #recent-posts #categoryBar{box-sizing:border-box;padding-inline:20px}
   #catalog-bar .catalog-list-item a,#catalog-bar .catalog-more{padding-inline:5px!important}
 }
+
+/* Card artwork is a complete image, not a crop; original article figures are untouched. */
+#home_top .topGroup .post_cover img[src*="/img/covers/reframed/"],
+#recent-posts .post_cover img[src*="/img/covers/reframed/"]{
+  object-fit:contain!important;object-position:center!important;background:#f0eee8;
+}
+#home_top .topGroup .post_cover img[src*="/img/xhs/"],
+#recent-posts .post_cover img[src*="/img/xhs/"]{
+  object-fit:contain!important;object-position:center!important;background:#faf9f5;
+}
