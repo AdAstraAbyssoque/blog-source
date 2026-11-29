@@ -427,3 +427,70 @@ body,#article-container{font-family:var(--rc-reading)}
 }
 
 #home_top,#home_top .categoryGroup,#categoryBar,#recent-posts>.recent-post-item:not(:first-child){animation:none}
+
+/* Card text is content: let the card grow instead of squeezing or clamping it. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+:is(#home_top .topGroup,#recent-posts) .recent-post-info .article-title{
+  display:block!important;overflow:visible!important;text-overflow:clip!important;
+  -webkit-line-clamp:unset!important;line-clamp:none;white-space:normal!important;
+  word-break:normal;overflow-wrap:anywhere;letter-spacing:normal;
+  height:auto!important;min-height:0;max-height:none!important;
+  line-height:1.42!important;margin:0!important;font-family:var(--rc-reading);
+}
+:is(#home_top .topGroup,#recent-posts) .recent-post-info{min-width:0}
+#recent-posts>.recent-post-item .recent-post-info :is(.newPost,.unvisited-post,.article-meta-label,.anzhiyufont,.content){display:none!important}
+#recent-posts>.recent-post-item .recent-post-info .recent-post-info-top-tips{margin:0 0 5px!important}
+#recent-posts>.recent-post-item .recent-post-info .article-meta-wrap{
+  display:flex;flex-wrap:wrap;justify-content:space-between;column-gap:12px;row-gap:5px;
+  font:400 12px/1.5 var(--rc-reading);margin-top:9px;
+}
+#recent-posts>.recent-post-item .recent-post-info .article-meta-wrap .article-meta,
+#recent-posts>.recent-post-item .recent-post-info .article-meta__tags{
+  white-space:normal;overflow:visible;font:inherit;margin:0!important
+}
+#recent-posts>.recent-post-item .recent-post-info .article-meta-wrap .article-meta{
+  display:flex;flex-wrap:wrap;gap:4px 10px;max-width:100%;min-width:0;
+}
+#recent-posts>.recent-post-item .recent-post-info .post-meta-date{font:inherit;white-space:nowrap;margin:0!important}
+#catalog-bar{height:auto!important;min-height:36px;padding:4px 6px;gap:4px}
+#catalog-bar #catalog-list{display:flex;flex-wrap:wrap;overflow:visible!important;gap:3px;height:auto!important}
+#catalog-bar .catalog-list-item{margin:0!important;min-width:0}
+#catalog-bar .catalog-list-item a,#catalog-bar .catalog-more{
+  white-space:nowrap;padding:5px 7px!important;height:auto!important;
+  font:550 13px/1.35 var(--rc-reading);display:block;letter-spacing:normal;
+}
+#catalog-bar .category-bar-next{display:none!important}
+@media(max-width:768px){
+  #home_top .categoryGroup a.categoryButton{justify-content:center;min-height:38px;padding:0 4px}
+  #home_top .categoryGroup .categoryButtonText{line-height:1.3;height:auto;margin:0;letter-spacing:normal;font-size:13px}
+  #home_top .topGroup{align-items:stretch;padding-bottom:6px}
+  #home_top .topGroup>.recent-post-item{height:auto!important;min-height:0;overflow:hidden;align-items:stretch}
+  #home_top .topGroup>.recent-post-item .post_cover{flex:0 0 auto}
+  #home_top .topGroup>.recent-post-item .post_cover a{height:108px!important}
+  #home_top .topGroup>.recent-post-item .recent-post-info{height:auto!important;padding:9px 12px 12px;min-height:0;flex:1}
+  #home_top .topGroup>.recent-post-item .recent-post-info .article-title{font-size:16px!important;font-weight:620}
+  #recent-posts>.recent-post-item{min-width:0;min-height:0}
+  #recent-posts>.recent-post-item:has(.post_cover) .recent-post-info{min-height:0;padding:12px 14px 14px}
+  #recent-posts>.recent-post-item .recent-post-info .article-title{font-size:18px!important;font-weight:620}
+  #recent-posts>.recent-post-item .recent-post-info-top-tips{font-size:12px;line-height:1.4}
+  #recent-posts>.recent-post-item .recent-post-info .article-meta-wrap{min-height:0}
+}
+@media(max-width:480px){
+  #home_top .topGroup>.recent-post-item{flex-basis:100%;max-width:none}
+  #home_top .topGroup>.recent-post-item .recent-post-info{padding-inline:11px}
+}
+/* The inherited 50px shell otherwise clips wrapped labels on small iPhones. */
+#recent-posts #categoryBar{position:static;align-items:stretch}
+#recent-posts #category-bar{
+  height:auto;min-height:0;padding:0;overflow:visible;animation:none;
+  display:block;background:transparent;border:0;margin:0 0 11px
+}
+#recent-posts #category-bar #catalog-bar{
+  margin:0;overflow:visible;display:grid;grid-template-columns:minmax(0,1fr) auto;
+  align-items:start
+}
+#catalog-bar .catalog-list-item a,#catalog-bar .catalog-more{margin:0!important}
+@media(max-width:768px){
+  #recent-posts #categoryBar{box-sizing:border-box;padding-inline:20px}
+  #catalog-bar .catalog-list-item a,#catalog-bar .catalog-more{padding-inline:5px!important}
+}
